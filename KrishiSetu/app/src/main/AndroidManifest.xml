@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+
+    <application
+        android:usesCleartextTraffic="true"
+        android:allowBackup="true"
+        android:label="KrishiSetu"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.KrishiSetu">
+        <activity
+            android:name=".ExpertDashboardActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MyExpertResponsesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ExpertRequestActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".CropDoctorActivity"
+            android:exported="false" />
+
+        <activity android:name=".AIChatbotActivity" />
+        <activity android:name=".WeatherCropActivity" />
+
+        <activity
+            android:name=".FarmerOrdersActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MyOrdersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MarketplaceActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AddProductActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyProductsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true">
+
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+
+</manifest>

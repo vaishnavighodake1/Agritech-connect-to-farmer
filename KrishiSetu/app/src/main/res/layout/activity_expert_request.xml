@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8F1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="कृषी तज्ज्ञांचा सल्ला"
+            android:textColor="#245C35"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="तुमच्या पिकाची समस्या आणि माहिती भरा."
+            android:textColor="#536456"
+            android:textSize="15sp"
+            android:paddingBottom="20dp" />
+
+        <EditText
+            android:id="@+id/etExpertCropName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="पिकाचे नाव"
+            android:inputType="textCapSentences"
+            android:padding="14dp"
+            android:backgroundTint="#438A50" />
+
+        <EditText
+            android:id="@+id/etExpertProblem"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:layout_marginTop="14dp"
+            android:hint="पिकाची समस्या लिहा"
+            android:gravity="top"
+            android:inputType="textCapSentences|textMultiLine"
+            android:padding="14dp"
+            android:backgroundTint="#438A50" />
+
+        <EditText
+            android:id="@+id/etExpertLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:hint="गाव / जिल्हा (ऐच्छिक)"
+            android:inputType="textCapSentences"
+            android:padding="14dp"
+            android:backgroundTint="#438A50" />
+
+        <ProgressBar
+            android:id="@+id/progressExpertRequest"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="18dp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnSubmitExpertRequest"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:text="सल्ल्याची विनंती पाठवा"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#287A3D" />
+
+        <TextView
+            android:id="@+id/tvExpertRequestStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textColor="#245C35"
+            android:textSize="15sp" />
+
+    </LinearLayout>
+</ScrollView>

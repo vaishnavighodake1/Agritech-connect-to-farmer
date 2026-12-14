@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+    <resources>
+        <string name="app_name">कृषिसेतु</string>
+        <string name="register_title">अपना खाता बनाएँ</string>
+        <string name="register_subtitle">कृषिसेतु समुदाय से जुड़ें</string>
+        <string name="label_language">भाषा चुनें</string>
+        <string name="label_name">पूरा नाम</string>
+        <string name="hint_name">अपना नाम लिखें</string>
+        <string name="label_phone">मोबाइल नंबर</string>
+        <string name="hint_phone">मोबाइल नंबर लिखें</string>
+        <string name="label_password">पासवर्ड</string>
+        <string name="hint_password">पासवर्ड लिखें</string>
+        <string name="join_as">मैं किस रूप में जुड़ना चाहता/चाहती हूँ</string>
+        <string name="role_farmer">🌾 किसान</string>
+        <string name="role_buyer">🛒 खरीदार</string>
+        <string name="btn_register">रजिस्टर करें</string>
+        <string name="back_to_login">पहले से रजिस्टर हैं? लॉगिन करें</string>
+
+    <string name="login_tagline">स्मार्ट खेती। सीधा बाजार। बेहतर विकास।</string>
+    <string name="login_welcome">फिर से स्वागत है!</string>
+    <string name="login_subtitle">आगे बढ़ने के लिए लॉगिन करें</string>
+    <string name="btn_login">लॉगिन करें</string>
+    <string name="no_account">खाता नहीं है?</string>
+    <string name="register_link">रजिस्टर करें</string>
+    <string name="login_footer">ताज़ा कृषि उत्पाद • सीधे आपके पास</string>
+
+    <string name="error_enter_name">कृपया अपना नाम लिखें</string>
+    <string name="error_valid_phone">सही मोबाइल नंबर लिखें</string>
+    <string name="error_password_length">पासवर्ड 8 से 72 अक्षरों का होना चाहिए</string>
+    <string name="error_select_role">कृपया किसान या खरीदार चुनें</string>
+    <string name="error_enter_phone">कृपया मोबाइल नंबर लिखें</string>
+    <string name="error_enter_password">कृपया पासवर्ड लिखें</string>
+    <string name="login_success">लॉगिन सफल हुआ</string>
+    <string name="login_failed">लॉगिन असफल। कृपया दोबारा प्रयास करें।</string>
+    <string name="register_success">रजिस्ट्रेशन सफल! कृपया लॉगिन करें।</string>
+    <string name="register_failed">रजिस्ट्रेशन असफल। कृपया दोबारा प्रयास करें।</string>
+    <string name="connection_error">कनेक्शन की समस्या। अपना इंटरनेट जाँचें।</string>
+    <string name="server_error">सर्वर में समस्या। कृपया बाद में प्रयास करें।</string>
+
+    <string name="home_welcome">कृषिसेतु में आपका स्वागत है</string>
+    <string name="home_subtitle">आपका कृषि बाज़ार</string>
+    <string name="home_banner_title">स्मार्ट खेती। सीधा बाज़ार।</string>
+    <string name="home_banner_subtitle">किसानों और खरीदारों को एक ही जगह जोड़ें।</string>
+    <string name="home_services">आपकी सेवाएँ</string>
+    <string name="home_browse_products">🛒  उत्पाद देखें</string>
+    <string name="home_add_product">＋  कृषि उत्पाद जोड़ें</string>
+    <string name="home_orders">📦  मेरे ऑर्डर</string>
+    <string name="home_weather">☀  मौसम और फसल</string>
+    <string name="home_ai_assistant">🤖  AI कृषि सहायक</string>
+    <string name="home_logout">लॉगआउट</string>
+
+    <string name="dashboard_farmer">किसान डैशबोर्ड</string>
+    <string name="dashboard_buyer">खरीदार डैशबोर्ड</string>
+    <string name="dashboard_admin">एडमिन डैशबोर्ड</string>
+    <string name="my_farm_products">मेरे कृषि उत्पाद</string>
+    <string name="manage_products">उत्पाद प्रबंधित करें</string>
+    <string name="admin_products_message">उत्पाद प्रबंधन की सुविधा अभी उपलब्ध नहीं है।</string>
+
+    <string name="market_loading">मार्केटप्लेस लोड हो रहा है...</string>
+    <string name="market_no_products">अभी कोई उत्पाद उपलब्ध नहीं है।</string>
+    <string name="market_load_error">उत्पाद लोड नहीं हुए। अपना इंटरनेट जाँचें।</string>
+    <string name="market_network_error">नेटवर्क की समस्या। अपना इंटरनेट जाँचें।</string>
+    <string name="market_product">उत्पाद</string>
+    <string name="market_price">कीमत: ₹%1$s</string>
+    <string name="market_quantity">उपलब्ध मात्रा: %1$s</string>
+    <string name="market_farmer">किसान: %1$s</string>
+    <string name="market_local_farmer">स्थानीय किसान</string>
+    <string name="market_no_description">विवरण उपलब्ध नहीं है</string>
+    <string name="market_place_order">ऑर्डर करें</string>
+    <string name="market_enter_quantity">मात्रा दर्ज करें</string>
+    <string name="market_out_of_stock">यह उत्पाद स्टॉक में नहीं है।</string>
+    <string name="market_order_title">%1$s का ऑर्डर</string>
+    <string name="market_order_details">प्रति यूनिट कीमत: ₹%1$s\nउपलब्ध मात्रा: %2$s</string>
+    <string name="market_cancel">रद्द करें</string>
+    <string name="market_continue">जारी रखें</string>
+    <string name="market_invalid_quantity">उपलब्ध स्टॉक के अनुसार सही मात्रा दर्ज करें।</string>
+    <string name="market_invalid_number">सही मात्रा दर्ज करें।</string>
+    <string name="market_confirm_order">ऑर्डर की पुष्टि करें</string>
+    <string name="market_confirm_details">उत्पाद: %1$s\nमात्रा: %2$s\nकुल: ₹%3$s</string>
+    <string name="market_login_again">कृपया दोबारा लॉगिन करें।</string>
+    <string name="market_buyer_required">कृपया खरीदार खाते से लॉगिन करें।</string>
+    <string name="market_placing_order">ऑर्डर दिया जा रहा है...</string>
+    <string name="market_order_success">ऑर्डर सफलतापूर्वक दिया गया!</string>
+    <string name="market_login_expired">लॉगिन की अवधि समाप्त हो गई या खरीदार खाता आवश्यक है।</string>
+    <string name="market_stock_error">मात्रा गलत है या पर्याप्त स्टॉक नहीं है।</string>
+    <string name="market_order_failed">ऑर्डर नहीं हो सका। कृपया दोबारा प्रयास करें।</string>
+    <string name="marketplace_title">कृषिसेतु मार्केटप्लेस</string>
+
+    <string name="orders_login_again">अपने ऑर्डर देखने के लिए कृपया दोबारा लॉगिन करें।</string>
+    <string name="orders_loading">आपके ऑर्डर लोड हो रहे हैं...</string>
+    <string name="orders_session_expired">लॉगिन की अवधि समाप्त हो गई है या खरीदार खाता आवश्यक है। कृपया दोबारा लॉगिन करें।</string>
+    <string name="orders_http_error">ऑर्डर लोड नहीं हुए। HTTP त्रुटि: %1$d</string>
+    <string name="orders_load_failed">आपके ऑर्डर लोड नहीं हो सके।</string>
+    <string name="orders_empty">आपने अभी तक कोई ऑर्डर नहीं दिया है।</string>
+    <string name="orders_refresh">ऑर्डर रीफ्रेश करें</string>
+    <string name="orders_network_error">नेटवर्क की समस्या। इंटरनेट जाँचें और दोबारा प्रयास करें।</string>
+    <string name="orders_product">उत्पाद</string>
+    <string name="orders_id">ऑर्डर नंबर: #%1$d</string>
+    <string name="orders_farmer">किसान: %1$s</string>
+    <string name="orders_quantity">मात्रा: %1$s</string>
+    <string name="orders_unit_price">प्रति यूनिट कीमत: ₹%1$s</string>
+    <string name="orders_total">कुल राशि: ₹%1$s</string>
+    <string name="orders_status">स्थिति: %1$s</string>
+    <string name="orders_date">ऑर्डर की तारीख: %1$s</string>
+    <string name="orders_not_available">उपलब्ध नहीं</string>
+    <string name="orders_title">मेरे ऑर्डर</string>
+    <string name="farmer_orders_title">प्राप्त ऑर्डर</string>
+    <string name="farmer_orders_loading">प्राप्त ऑर्डर लोड हो रहे हैं...</string>
+    <string name="farmer_orders_refresh">ऑर्डर रीफ्रेश करें</string>
+
+    <string name="farmer_orders_login_again">कृपया दोबारा लॉगिन करें।</string>
+    <string name="farmer_orders_session_expired">लॉगिन की अवधि समाप्त हो गई है। कृपया दोबारा लॉगिन करें।</string>
+    <string name="farmer_orders_http_error">ऑर्डर लोड नहीं हुए। HTTP त्रुटि: %1$d</string>
+    <string name="farmer_orders_load_failed">प्राप्त ऑर्डर लोड नहीं हो सके।</string>
+    <string name="farmer_orders_empty">अभी तक कोई ऑर्डर प्राप्त नहीं हुआ है।</string>
+    <string name="farmer_orders_network_error">नेटवर्क की समस्या। इंटरनेट जाँचें और दोबारा प्रयास करें।</string>
+    <string name="farmer_orders_error_details">त्रुटि: %1$s</string>
+    <string name="farmer_orders_product">उत्पाद</string>
+    <string name="farmer_orders_id">ऑर्डर नंबर: #%1$d</string>
+    <string name="farmer_orders_buyer">खरीदार: %1$s</string>
+    <string name="farmer_orders_quantity">मात्रा: %1$s</string>
+    <string name="farmer_orders_unit_price">प्रति यूनिट कीमत: ₹%1$s</string>
+    <string name="farmer_orders_total">कुल राशि: ₹%1$s</string>
+    <string name="farmer_orders_status">स्थिति: %1$s</string>
+    <string name="farmer_orders_date">ऑर्डर की तारीख: %1$s</string>
+    <string name="farmer_orders_completed">पूरा हुआ</string>
+    <string name="farmer_orders_cancelled">ऑर्डर रद्द किया गया</string>
+    <string name="farmer_orders_confirm">ऑर्डर की पुष्टि करें</string>
+    <string name="farmer_orders_ship">ऑर्डर भेजें</string>
+    <string name="farmer_orders_deliver">डिलीवर किया गया चिह्नित करें</string>
+    <string name="farmer_orders_update_status">स्थिति अपडेट करें</string>
+    <string name="farmer_orders_no_further_update">अब स्थिति अपडेट नहीं की जा सकती।</string>
+    <string name="farmer_orders_status_updated">ऑर्डर की स्थिति अपडेट हुई: %1$s</string>
+    <string name="farmer_orders_update_failed">ऑर्डर की स्थिति अपडेट नहीं हुई। HTTP त्रुटि: %1$d</string>
+    <string name="farmer_orders_not_available">उपलब्ध नहीं</string>
+
+    <string name="my_products_title">मेरे उत्पाद</string>
+    <string name="my_products_add_product">उत्पाद जोड़ें</string>
+    <string name="my_products_login_again">कृपया दोबारा लॉगिन करें।</string>
+    <string name="my_products_loading">आपके उत्पाद लोड हो रहे हैं...</string>
+    <string name="my_products_http_error">उत्पाद लोड नहीं हुए। HTTP त्रुटि: %1$d</string>
+    <string name="my_products_load_failed">उत्पाद लोड नहीं हो सके।</string>
+    <string name="my_products_empty">आपने अभी तक कोई उत्पाद नहीं जोड़ा है।</string>
+    <string name="my_products_count">आपके उत्पाद: %1$d</string>
+    <string name="my_products_connection_failed">कनेक्शन विफल हुआ। इंटरनेट और बैकएंड सर्वर जाँचें।</string>
+    <string name="my_products_network_error">नेटवर्क की समस्या। कृपया दोबारा प्रयास करें।</string>
+    <string name="my_products_unnamed">बिना नाम का उत्पाद</string>
+    <string name="my_products_price">कीमत: ₹%1$s</string>
+    <string name="my_products_quantity">मात्रा: %1$s</string>
+    <string name="my_products_list_description">आपके उत्पादों की सूची</string>
+
+    <string name="add_product_form_description">कृषि उत्पाद जोड़ने का फ़ॉर्म</string>
+    <string name="add_product_title">🌱 कृषि उत्पाद जोड़ें</string>
+    <string name="add_product_subtitle">अपने उत्पाद की जानकारी भरें</string>
+    <string name="add_product_name_hint">उत्पाद का नाम (जैसे टमाटर)</string>
+    <string name="add_product_price_hint">प्रति किलो कीमत (₹)</string>
+    <string name="add_product_quantity_hint">उपलब्ध मात्रा (किलो)</string>
+    <string name="add_product_description_hint">उत्पाद का विवरण</string>
+    <string name="add_product_save">उत्पाद सेव करें</string>
+
+    <string name="add_product_required_fields">कृपया उत्पाद का नाम, कीमत और मात्रा भरें।</string>
+    <string name="add_product_positive_values">कीमत और मात्रा शून्य से अधिक होनी चाहिए।</string>
+    <string name="add_product_invalid_numbers">कृपया सही कीमत और मात्रा दर्ज करें।</string>
+    <string name="add_product_login_again">कृपया दोबारा लॉगिन करें।</string>
+    <string name="add_product_saving">सेव हो रहा है...</string>
+    <string name="add_product_success">उत्पाद सफलतापूर्वक जोड़ दिया गया!</string>
+    <string name="add_product_save_failed">उत्पाद नहीं जुड़ सका। कृपया दोबारा प्रयास करें।</string>
+    <string name="add_product_connection_error">कनेक्शन की समस्या। इंटरनेट और बैकएंड सर्वर जाँचें।</string>
+
+    <string name="weather_screen_description">मौसम और फसल सुझाव स्क्रीन</string>
+    <string name="weather_title">मौसम और फसल सुझाव</string>
+    <string name="weather_subtitle">खेती की योजना बनाने से पहले मौसम जाँचें।</string>
+    <string name="weather_city_hint">शहर का नाम लिखें (जैसे पंढरपुर)</string>
+    <string name="weather_check_button">मौसम जाँचें</string>
+    <string name="weather_location_default">स्थान: --</string>
+    <string name="weather_temperature_default">🌡️ तापमान: -- °C</string>
+    <string name="weather_temperature_label">तापमान</string>
+    <string name="weather_humidity_default">💧 आर्द्रता: -- %</string>
+    <string name="weather_rain_default">🌧️ बारिश की संभावना: -- %</string>
+    <string name="weather_condition_default">स्थिति: मौसम की जानकारी का इंतज़ार है</string>
+    <string name="weather_farming_conditions">🌾 खेती की परिस्थितियाँ चुनें</string>
+    <string name="weather_soil_label">मिट्टी का प्रकार</string>
+    <string name="weather_season_label">बुवाई का मौसम</string>
+    <string name="weather_crop_button">फसल के सुझाव पाएँ</string>
+    <string name="weather_crop_heading">🌱 फसल के सुझाव</string>
+    <string name="weather_crop_default">फसल के सुझाव पाने के लिए मिट्टी और बुवाई का मौसम चुनें।</string>
+
+    <string-array name="soil_types">
+        <item>मिट्टी चुनें</item>
+        <item>काली मिट्टी</item>
+        <item>लाल मिट्टी</item>
+        <item>जलोढ़ मिट्टी</item>
+        <item>रेतीली मिट्टी</item>
+        <item>चिकनी मिट्टी</item>
+        <item>दोमट मिट्टी</item>
+    </string-array>
+
+    <string-array name="sowing_seasons">
+        <item>बुवाई का मौसम चुनें</item>
+        <item>खरीफ (मानसून)</item>
+        <item>रबी (सर्दी)</item>
+        <item>गर्मी</item>
+    </string-array>
+
+
+        <string name="weather_select_soil_season">कृपया मिट्टी और बुवाई का मौसम चुनें।</string>
+        <string name="crop_selected_soil">चुनी गई मिट्टी:</string>
+        <string name="crop_selected_season">चुना गया मौसम:</string>
+        <string name="crop_potential_heading">इन फसलों पर विचार कर सकते हैं:</string>
+
+        <string name="crop_kharif_black">• कपास\n• सोयाबीन\n• अरहर (तूर)</string>
+        <string name="crop_kharif_red">• मूंगफली\n• रागी\n• अरहर (तूर)</string>
+        <string name="crop_kharif_alluvial">• धान (पर्याप्त पानी होने पर)\n• मक्का\n• सोयाबीन</string>
+        <string name="crop_kharif_sandy">• बाजरा\n• मूंगफली</string>
+        <string name="crop_kharif_clay">• धान (पानी और जल निकासी उपयुक्त होने पर)\n• सोयाबीन</string>
+        <string name="crop_kharif_other">• मक्का\n• सोयाबीन\n• मूंगफली</string>
+
+        <string name="crop_rabi_black">• चना\n• कुसुम\n• गेहूँ (सिंचाई उपलब्ध होने पर)</string>
+        <string name="crop_rabi_red">• चना\n• ज्वार</string>
+        <string name="crop_rabi_alluvial">• गेहूँ\n• सरसों\n• चना</string>
+        <string name="crop_rabi_sandy">• सरसों\n• चना (उपयुक्त होने पर)</string>
+        <string name="crop_rabi_other">• गेहूँ (उपयुक्त होने पर)\n• चना\n• सरसों</string>
+
+        <string name="crop_summer_sandy">• तरबूज\n• खरबूजा</string>
+        <string name="crop_summer_black">• मूंग\n• तिल</string>
+        <string name="crop_summer_other">• मूंग\n• तरबूज\n• सिंचाई के साथ सब्जियाँ</string>
+
+        <string name="crop_weather_checks">मौसम के अनुसार जाँच:</string>
+        <string name="crop_high_temperature">• तापमान अधिक है: गर्मी सहन करने की क्षमता और सिंचाई की जरूरत जाँचें।</string>
+        <string name="crop_current_temperature">• वर्तमान तापमान: %1$.1f °C</string>
+        <string name="crop_check_forecast">• बुवाई से पहले स्थानीय मौसम पूर्वानुमान जाँचें।</string>
+        <string name="crop_high_humidity">• नमी अधिक है: फसलों में फफूंद रोग पर नजर रखें।</string>
+        <string name="crop_rain_risk">• बारिश का जोखिम: जल निकासी जाँचें और अनावश्यक सिंचाई से बचें।</string>
+        <string name="crop_check_moisture">• मिट्टी की नमी और सिंचाई की उपलब्धता जाँचें।</string>
+        <string name="crop_general_disclaimer">ये सामान्य सुझाव हैं, निश्चित सिफारिशें नहीं। स्थानीय कृषि अधिकारी से वर्षा, मिट्टी, पानी की उपलब्धता, फसल की किस्म और बुवाई की तारीख की पुष्टि करें।</string>
+
+
+            <string name="doctor_title">फसल और मिट्टी के डॉक्टर</string>
+            <string name="take_photo">फोटो लें</string>
+            <string name="choose_photo">फोटो चुनें</string>
+            <string name="analysis_type">जाँच का प्रकार चुनें</string>
+            <string name="crop_disease">फसल की बीमारी</string>
+            <string name="pest_problem">कीट की समस्या</string>
+            <string name="soil_condition">मिट्टी की स्थिति</string>
+            <string name="crop_name_hint">फसल का नाम लिखें</string>
+            <string name="crop_problem_hint">फसल या मिट्टी की समस्या लिखें</string>
+            <string name="analyze_photo">AI से फोटो की जाँच करें</string>
+            <string name="request_expert">कृषि विशेषज्ञ से सलाह लें</string>
+            <string name="analysis_result">जाँच का परिणाम</string>
+            <string name="photo_required">पहले फोटो लें या चुनें।</string>
+            <string name="photo_selected">फोटो सफलतापूर्वक चुनी गई।</string>
+            <string name="analysis_pending">AI जाँच सेवा अगले चरण में जोड़ी जाएगी।</string>
+            <string name="expert_pending">विशेषज्ञ की सलाह की सुविधा अगले चरण में जोड़ी जाएगी।</string>
+
+    <string name="photo_captured_message">फोटो ले ली गई है। AI जाँच की सुविधा अगले चरण में जोड़ी जाएगी।</string>
+    <string name="no_photo_captured">फोटो नहीं ली गई।</string>
+
+
+    <string name="doctor_description">AI की मदद से सलाह पाने और कृषि विशेषज्ञ से समीक्षा का अनुरोध करने के लिए फसल या मिट्टी की फोटो अपलोड करें।</string>
+    <string name="crop_photo_description">चुनी गई फसल या मिट्टी की फोटो</string>
+
+    <string name="analysis_type_question">आप क्या जाँचना चाहते हैं?</string>
+
+    <string name="analysis_result_placeholder">जाँच का परिणाम यहाँ दिखाई देगा।</string>
+    <string name="doctor_disclaimer">AI के परिणाम शुरुआती जानकारी हैं। फसल की गंभीर समस्याओं के लिए योग्य कृषि विशेषज्ञ से सलाह लें।</string>
+    <string name="expert_advice">विशेषज्ञ की सलाह</string>
+
+
+
+
+
+
+
+
+
+
+</resources>
+

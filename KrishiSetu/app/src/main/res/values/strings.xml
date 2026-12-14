@@ -1,0 +1,287 @@
+<resources>
+    <string name="app_name">KrishiSetu</string>
+    <string name="register_title">Create Your Account</string>
+    <string name="register_subtitle">Join the KrishiSetu community</string>
+    <string name="label_language">Choose Language</string>
+    <string name="label_name">Full Name</string>
+    <string name="hint_name">Enter your name</string>
+    <string name="label_phone">Phone Number</string>
+    <string name="hint_phone">Enter phone number</string>
+    <string name="label_password">Password</string>
+    <string name="hint_password">Enter password</string>
+    <string name="join_as">I want to join as</string>
+    <string name="role_farmer">🌾 Farmer</string>
+    <string name="role_buyer">🛒 Buyer</string>
+    <string name="btn_register">Register</string>
+    <string name="back_to_login">Already registered? Login</string>
+
+    <string name="login_tagline">Smart Farming. Direct Market. Better Growth.</string>
+    <string name="login_welcome">Welcome Back!</string>
+    <string name="login_subtitle">Login to continue</string>
+    <string name="btn_login">Login</string>
+    <string name="no_account">Don\'t have an account?</string>
+    <string name="register_link">Register</string>
+    <string name="login_footer">Farm Fresh • Direct to You</string>
+
+    <!-- Validation Messages -->
+    <string name="error_enter_name">Please enter your name</string>
+    <string name="error_valid_phone">Enter a valid phone number</string>
+    <string name="error_password_length">Password must be 8 to 72 characters</string>
+    <string name="error_select_role">Please select Farmer or Buyer</string>
+
+    <!-- Login Messages -->
+    <string name="error_enter_phone">Please enter your phone number</string>
+    <string name="error_enter_password">Please enter your password</string>
+    <string name="login_success">Login successful</string>
+    <string name="login_failed">Login failed. Please try again.</string>
+
+    <!-- Registration Messages -->
+    <string name="register_success">Registration successful! Please login.</string>
+    <string name="register_failed">Registration failed. Please try again.</string>
+
+    <!-- Network Messages -->
+    <string name="connection_error">Connection error. Please check your internet.</string>
+    <string name="server_error">Server error. Please try again later.</string>
+
+    <string name="home_welcome">Welcome to KrishiSetu</string>
+    <string name="home_subtitle">Your agriculture marketplace</string>
+    <string name="home_banner_title">Smart Farming. Direct Market.</string>
+    <string name="home_banner_subtitle">Connect farmers and buyers in one place.</string>
+    <string name="home_services">Your Services</string>
+    <string name="home_browse_products">🛒  Browse Products</string>
+    <string name="home_add_product">＋  Add Farm Product</string>
+    <string name="home_orders">📦  My Orders</string>
+    <string name="home_weather">☀  Weather &amp; Crop</string>
+    <string name="home_ai_assistant">🤖  AI Farming Assistant</string>
+    <string name="home_logout">Logout</string>
+
+    <string name="dashboard_farmer">Farmer Dashboard</string>
+    <string name="dashboard_buyer">Buyer Dashboard</string>
+    <string name="dashboard_admin">Admin Dashboard</string>
+    <string name="my_farm_products">My Farm Products</string>
+    <string name="manage_products">Manage Products</string>
+    <string name="admin_products_message">Product management is not available yet.</string>
+
+    <string name="market_loading">Loading marketplace...</string>
+    <string name="market_no_products">No products available yet.</string>
+    <string name="market_load_error">Could not load products. Check your connection.</string>
+    <string name="market_network_error">Network error. Please check your connection.</string>
+    <string name="market_product">Product</string>
+    <string name="market_price">Price: ₹%1$s</string>
+    <string name="market_quantity">Available quantity: %1$s</string>
+    <string name="market_farmer">Farmer: %1$s</string>
+    <string name="market_local_farmer">Local farmer</string>
+    <string name="market_no_description">No description</string>
+    <string name="market_place_order">Place Order</string>
+    <string name="market_enter_quantity">Enter quantity</string>
+    <string name="market_out_of_stock">This product is out of stock.</string>
+    <string name="market_order_title">Order %1$s</string>
+    <string name="market_order_details">Price per unit: ₹%1$s\nAvailable: %2$s</string>
+    <string name="market_cancel">Cancel</string>
+    <string name="market_continue">Continue</string>
+    <string name="market_invalid_quantity">Enter a valid quantity within available stock.</string>
+    <string name="market_invalid_number">Enter a valid quantity.</string>
+    <string name="market_confirm_order">Confirm Order</string>
+    <string name="market_confirm_details">Product: %1$s\nQuantity: %2$s\nTotal: ₹%3$s</string>
+    <string name="market_login_again">Please login again.</string>
+    <string name="market_buyer_required">Please login using a buyer account.</string>
+    <string name="market_placing_order">Placing order...</string>
+    <string name="market_order_success">Order placed successfully!</string>
+    <string name="market_login_expired">Login expired or buyer account required.</string>
+    <string name="market_stock_error">Invalid quantity or insufficient stock.</string>
+    <string name="market_order_failed">Could not place order. Please try again.</string>
+    <string name="marketplace_title">KrishiSetu Marketplace</string>
+    <string name="orders_refresh">Refresh Orders</string>
+    <string name="orders_login_again">Please log in again to view your orders.</string>
+    <string name="orders_loading">Loading your orders...</string>
+    <string name="orders_session_expired">Session expired or buyer login required. Please log in again.</string>
+    <string name="orders_http_error">Could not load orders. Error: HTTP %1$d</string>
+    <string name="orders_load_failed">Could not load your orders.</string>
+    <string name="orders_empty">You have not placed any orders yet.</string>
+    <string name="orders_network_error">Network error. Check your connection and try again.</string>
+    <string name="orders_product">Product</string>
+    <string name="orders_id">Order ID: #%1$d</string>
+    <string name="orders_farmer">Farmer: %1$s</string>
+    <string name="orders_quantity">Quantity: %1$s</string>
+    <string name="orders_unit_price">Price per unit: ₹%1$s</string>
+    <string name="orders_total">Total Amount: ₹%1$s</string>
+    <string name="orders_status">Status: %1$s</string>
+    <string name="orders_date">Order Date: %1$s</string>
+    <string name="orders_not_available">Not available</string>
+    <string name="orders_title">My Orders</string>
+
+    <string name="farmer_orders_title">Received Orders</string>
+    <string name="farmer_orders_loading">Loading received orders...</string>
+    <string name="farmer_orders_refresh">Refresh Orders</string>
+
+    <string name="farmer_orders_login_again">Please log in again.</string>
+    <string name="farmer_orders_session_expired">Session expired. Please log in again.</string>
+    <string name="farmer_orders_http_error">Could not load orders. HTTP error: %1$d</string>
+    <string name="farmer_orders_load_failed">Could not load received orders.</string>
+    <string name="farmer_orders_empty">No orders received yet.</string>
+    <string name="farmer_orders_network_error">Network error. Check your connection and try again.</string>
+    <string name="farmer_orders_error_details">Error: %1$s</string>
+    <string name="farmer_orders_product">Product</string>
+    <string name="farmer_orders_id">Order ID: #%1$d</string>
+    <string name="farmer_orders_buyer">Buyer: %1$s</string>
+    <string name="farmer_orders_quantity">Quantity: %1$s</string>
+    <string name="farmer_orders_unit_price">Price per unit: ₹%1$s</string>
+    <string name="farmer_orders_total">Total Amount: ₹%1$s</string>
+    <string name="farmer_orders_status">Status: %1$s</string>
+    <string name="farmer_orders_date">Order Date: %1$s</string>
+    <string name="farmer_orders_completed">Completed</string>
+    <string name="farmer_orders_cancelled">Order Cancelled</string>
+    <string name="farmer_orders_confirm">Confirm Order</string>
+    <string name="farmer_orders_ship">Ship Order</string>
+    <string name="farmer_orders_deliver">Mark as Delivered</string>
+    <string name="farmer_orders_update_status">Update Status</string>
+    <string name="farmer_orders_no_further_update">No further status update available.</string>
+    <string name="farmer_orders_status_updated">Order status updated to %1$s</string>
+    <string name="farmer_orders_update_failed">Could not update order status. HTTP error: %1$d</string>
+    <string name="farmer_orders_not_available">Not available</string>
+
+    <string name="my_products_title">My Products</string>
+    <string name="my_products_add_product">Add Product</string>
+    <string name="my_products_login_again">Please log in again.</string>
+    <string name="my_products_loading">Loading your products...</string>
+    <string name="my_products_http_error">Could not load products. HTTP error: %1$d</string>
+    <string name="my_products_load_failed">Unable to load products.</string>
+    <string name="my_products_empty">You have not added any products yet.</string>
+    <string name="my_products_count">Your products: %1$d</string>
+    <string name="my_products_connection_failed">Connection failed. Check your internet and backend server.</string>
+    <string name="my_products_network_error">Network error. Please try again.</string>
+    <string name="my_products_unnamed">Unnamed product</string>
+    <string name="my_products_price">Price: ₹%1$s</string>
+    <string name="my_products_quantity">Quantity: %1$s</string>
+    <string name="my_products_list_description">Your product list</string>
+
+    <string name="add_product_form_description">Add farm product form</string>
+    <string name="add_product_title">🌱 Add Farm Product</string>
+    <string name="add_product_subtitle">Enter your product details</string>
+    <string name="add_product_name_hint">Product name (e.g. Tomato)</string>
+    <string name="add_product_price_hint">Price per kg (₹)</string>
+    <string name="add_product_quantity_hint">Available quantity (kg)</string>
+    <string name="add_product_description_hint">Product description</string>
+    <string name="add_product_save">Save Product</string>
+
+    <string name="add_product_required_fields">Please enter product name, price and quantity.</string>
+    <string name="add_product_positive_values">Price and quantity must be positive numbers.</string>
+    <string name="add_product_invalid_numbers">Enter valid price and quantity.</string>
+    <string name="add_product_login_again">Please log in again.</string>
+    <string name="add_product_saving">Saving...</string>
+    <string name="add_product_success">Product added successfully!</string>
+    <string name="add_product_save_failed">Failed to add product. Please try again.</string>
+    <string name="add_product_connection_error">Connection error. Check your internet and backend server.</string>
+
+    <string name="weather_screen_description">Weather and crop suggestions screen</string>
+    <string name="weather_title">Weather &amp; Crop Suggestions</string>
+    <string name="weather_subtitle">Check weather before planning your farming activities.</string>
+    <string name="weather_city_hint">Enter city (e.g. Pandharpur)</string>
+    <string name="weather_check_button">Check Weather</string>
+    <string name="weather_location_default">Location: --</string>
+    <string name="weather_temperature_default">🌡️ Temperature: -- °C</string>
+    <string name="weather_temperature_label">Temperature</string>
+    <string name="weather_humidity_default">💧 Humidity: -- %</string>
+    <string name="weather_rain_default">🌧️ Rain probability: -- %</string>
+    <string name="weather_condition_default">Condition: Waiting for weather data</string>
+    <string name="weather_farming_conditions">🌾 Select Farming Conditions</string>
+    <string name="weather_soil_label">Soil Type</string>
+    <string name="weather_season_label">Sowing Season</string>
+    <string name="weather_crop_button">Get Crop Suggestions</string>
+    <string name="weather_crop_heading">🌱 Crop Suggestions</string>
+    <string name="weather_crop_default">Select soil type and sowing season to get crop suggestions.</string>
+
+    <string-array name="soil_types">
+        <item>Select soil type</item>
+        <item>Black soil</item>
+        <item>Red soil</item>
+        <item>Alluvial soil</item>
+        <item>Sandy soil</item>
+        <item>Clay soil</item>
+        <item>Loamy soil</item>
+    </string-array>
+
+    <string-array name="sowing_seasons">
+        <item>Select sowing season</item>
+        <item>Kharif (Monsoon)</item>
+        <item>Rabi (Winter)</item>
+        <item>Summer</item>
+    </string-array>
+
+    <string name="weather_select_soil_season">Please select soil type and sowing season.</string>
+    <string name="crop_selected_soil">Selected soil:</string>
+    <string name="crop_selected_season">Selected season:</string>
+    <string name="crop_potential_heading">Potential crops to consider:</string>
+    <string name="crop_kharif_black">• Cotton\n• Soybean\n• Pigeon pea (Tur)</string>
+    <string name="crop_kharif_red">• Groundnut\n• Finger millet (Ragi)\n• Pigeon pea (Tur)</string>
+    <string name="crop_kharif_alluvial">• Rice (where water is adequate)\n• Maize\n• Soybean</string>
+    <string name="crop_kharif_sandy">• Pearl millet (Bajra)\n• Groundnut</string>
+    <string name="crop_kharif_clay">• Rice (where water and drainage suit)\n• Soybean</string>
+    <string name="crop_kharif_other">• Maize\n• Soybean\n• Groundnut</string>
+    <string name="crop_rabi_black">• Chickpea (Chana)\n• Safflower\n• Wheat (if irrigated)</string>
+    <string name="crop_rabi_red">• Chickpea\n• Sorghum (Jowar)</string>
+    <string name="crop_rabi_alluvial">• Wheat\n• Mustard\n• Chickpea</string>
+    <string name="crop_rabi_sandy">• Mustard\n• Chickpea (where suitable)</string>
+    <string name="crop_rabi_other">• Wheat (if suitable)\n• Chickpea\n• Mustard</string>
+    <string name="crop_summer_sandy">• Watermelon\n• Muskmelon</string>
+    <string name="crop_summer_black">• Green gram (Moong)\n• Sesame</string>
+    <string name="crop_summer_other">• Green gram (Moong)\n• Watermelon\n• Vegetables with irrigation</string>
+    <string name="crop_weather_checks">Weather-based checks:</string>
+    <string name="crop_high_temperature">• High temperature: check heat tolerance and irrigation needs.</string>
+    <string name="crop_current_temperature">• Current temperature: %1$.1f °C.</string>
+    <string name="crop_check_forecast">• Check the local forecast before sowing.</string>
+    <string name="crop_high_humidity">• High humidity: monitor crops for fungal disease.</string>
+    <string name="crop_rain_risk">• Rain risk: check drainage and avoid unnecessary irrigation.</string>
+    <string name="crop_check_moisture">• Check soil moisture and irrigation availability.</string>
+    <string name="crop_general_disclaimer">These are general suggestions, not guaranteed recommendations. Confirm local rainfall, soil condition, water availability, variety and sowing dates with your local agriculture officer.</string>
+
+    <!-- Crop & Soil Doctor - English -->
+    <string name="doctor_title">Crop &amp; Soil Doctor</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_photo">Choose Photo</string>
+    <string name="analysis_type">Select Analysis Type</string>
+    <string name="crop_disease">Crop Disease</string>
+    <string name="pest_problem">Pest Problem</string>
+    <string name="soil_condition">Soil Condition</string>
+    <string name="crop_name_hint">Enter crop name</string>
+    <string name="crop_problem_hint">Describe the crop or soil problem</string>
+    <string name="analyze_photo">Analyze Photo with AI</string>
+    <string name="request_expert">Request Expert Review</string>
+    <string name="analysis_result">Analysis Result</string>
+    <string name="photo_required">Please take or select a photo first.</string>
+    <string name="photo_selected">Photo selected successfully.</string>
+    <string name="analysis_pending">AI analysis service will be connected next.</string>
+    <string name="expert_pending">Expert review service will be connected next.</string>
+
+    <string name="doctor_description">Upload a crop or soil photo to get AI guidance and request expert review.</string>
+    <string name="crop_photo_description">Selected crop or soil photo</string>
+    <string name="analysis_type_question">What do you want to check?</string>
+    <string name="analysis_result_placeholder">Your analysis will appear here.</string>
+    <string name="doctor_disclaimer">AI results are preliminary. Confirm serious crop problems with a qualified agriculture expert.</string>
+
+    <string name="photo_captured_message">Photo captured. AI analysis service will be connected next.</string>
+    <string name="no_photo_captured">No photo captured.</string>
+    <string name="expert_advice">Expert Advice</string>
+
+
+
+
+
+
+
+
+
+
+
+    <string-array name="language_options">
+            <item>English</item>
+            <item>मराठी</item>
+            <item>हिंदी</item>
+        </string-array>
+
+
+
+
+
+
+</resources>

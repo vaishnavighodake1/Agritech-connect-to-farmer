@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="analysis_types">
+        <item>तपासणीचा प्रकार निवडा</item>
+        <item>पिकावरील रोग</item>
+        <item>किडींची समस्या</item>
+        <item>मातीची स्थिती</item>
+    </string-array>
+</resources>

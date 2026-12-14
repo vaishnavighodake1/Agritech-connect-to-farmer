@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string-array name="analysis_types">
+        <item>Select analysis type</item>
+        <item>Crop Disease</item>
+        <item>Pest Problem</item>
+        <item>Soil Condition</item>
+    </string-array>
+
+</resources>

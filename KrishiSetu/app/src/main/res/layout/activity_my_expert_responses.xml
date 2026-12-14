@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8F1"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🌾 My Expert Responses"
+            android:textColor="#245C36"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnRefreshResponses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Refresh Responses"
+            android:backgroundTint="#2E7D32"
+            android:textColor="#FFFFFF" />
+
+        <ProgressBar
+            android:id="@+id/progressResponses"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:visibility="gone"
+            android:layout_margin="12dp" />
+
+        <TextView
+            android:id="@+id/tvResponsesMessage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Your requests and expert advice will appear here."
+            android:textColor="#526653"
+            android:textSize="15sp"
+            android:padding="10dp" />
+
+        <LinearLayout
+            android:id="@+id/layoutMyResponses"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+    </LinearLayout>
+</ScrollView>

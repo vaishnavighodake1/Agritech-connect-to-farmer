@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F8F1"
+    android:fillViewport="true"
+    android:contentDescription="@string/add_product_form_description">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/add_product_title"
+            android:textColor="#245C32"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/add_product_subtitle"
+            android:textSize="15sp"
+            android:textColor="#666666"
+            android:paddingBottom="20dp" />
+
+        <EditText
+            android:id="@+id/etProductName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/add_product_name_hint"
+            android:inputType="textCapWords"
+            android:minHeight="52dp"
+            android:padding="12dp"
+            android:backgroundTint="#39834B" />
+
+        <EditText
+            android:id="@+id/etProductPrice"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/add_product_price_hint"
+            android:inputType="numberDecimal"
+            android:minHeight="52dp"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:backgroundTint="#39834B" />
+
+        <EditText
+            android:id="@+id/etProductQuantity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/add_product_quantity_hint"
+            android:inputType="numberDecimal"
+            android:minHeight="52dp"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:backgroundTint="#39834B" />
+
+        <EditText
+            android:id="@+id/etProductDescription"
+            android:layout_width="match_parent"
+            android:layout_height="110dp"
+            android:hint="@string/add_product_description_hint"
+            android:gravity="top"
+            android:inputType="textCapSentences|textMultiLine"
+            android:layout_marginTop="12dp"
+            android:padding="12dp"
+            android:backgroundTint="#39834B" />
+
+        <Button
+            android:id="@+id/btnSaveProduct"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/add_product_save"
+            android:textAllCaps="false"
+            android:textSize="17sp"
+            android:backgroundTint="#2E7D32"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="24dp" />
+
+    </LinearLayout>
+</ScrollView>
